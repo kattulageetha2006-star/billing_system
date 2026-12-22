@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "admin123",
+      "role": "Administrator"
+    }
+  ],
+  "customers": [],
+  "products": [],
+  "pricing": [],
+  "subscriptions": [],
+  "usage": [],
+  "invoices": [],
+  "payments": [],
+  "manual_records": [],
+  "settings": {
+    "currency": "₹",
+    "language": "English",
+    "organization": "Unified Billing"
+  },
+  "logs": [
+    {
+      "time": "2026-12-22 15:10",
+      "message": "admin signed in"
+    }
+  ]
+}
